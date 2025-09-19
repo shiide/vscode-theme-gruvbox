@@ -1,8 +1,8 @@
-import { allColors } from "../../shared";
-import { Getter } from "../types";
+import { allColors } from "../../shared"
+import { Getter } from "../types"
 
 export const getPythonColors: Getter = (scheme) => {
-	const { aqua2, red2, blue2, fg2, yellow2 } = allColors[scheme];
+	const { aqua2, blue2, fg2, yellow2 } = allColors[scheme]
 	return [
 		{
 			name: "Python function",
@@ -20,14 +20,14 @@ export const getPythonColors: Getter = (scheme) => {
 				"storage.type.string.python",
 			],
 			settings: {
-				foreground: red2,
+				foreground: blue2,
 			},
 		},
 		{
 			name: "Async keyword",
 			scope: ["storage.type.function.async.python"],
 			settings: {
-				foreground: red2,
+				foreground: blue2,
 			},
 		},
 		{
@@ -59,5 +59,5 @@ export const getPythonColors: Getter = (scheme) => {
 				fontStyle: "bold",
 			},
 		},
-	];
-};
+	]
+}

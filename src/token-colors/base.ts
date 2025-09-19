@@ -1,5 +1,5 @@
-import { allColors } from "../shared";
-import { Getter } from "./types";
+import { allColors } from "../shared"
+import { Getter } from "./types"
 
 export const getBaseTokenColors: Getter = (scheme) => {
 	const {
@@ -19,7 +19,7 @@ export const getBaseTokenColors: Getter = (scheme) => {
 		purple1,
 		purple2,
 		grey,
-	} = allColors[scheme];
+	} = allColors[scheme]
 	return [
 		{
 			settings: {
@@ -198,13 +198,13 @@ export const getBaseTokenColors: Getter = (scheme) => {
 		{
 			scope: "keyword",
 			settings: {
-				foreground: red2,
+				foreground: blue1,
 			},
 		},
 		{
 			scope: "keyword.control",
 			settings: {
-				foreground: red2,
+				foreground: blue1,
 			},
 		},
 		{
@@ -370,5 +370,5 @@ export const getBaseTokenColors: Getter = (scheme) => {
 				fontStyle: "underline",
 			},
 		},
-	];
-};
+	]
+}
